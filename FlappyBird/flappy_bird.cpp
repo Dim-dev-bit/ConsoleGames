@@ -176,7 +176,7 @@ public:
             _dangerZone[i] = 0;
     }
 
-    void ClearScreen() {
+    void ClearActivePiece() {
         for (int i = 0; i < HEIGHT; ++i) {
             for (int j = 0; j < WIDTH; ++j) {
                 Screen[i][j] = 0;
@@ -206,7 +206,7 @@ public:
 
     void Update() {
         usleep(UWAIT_TIME);
-        ClearScreen();
+        ClearActivePiece();
         _myTime = (_myTime + 1) % 4200000;
         if (_myTime % COLUMN_INTERVAL == 0) {
             int count = GenerateRandomFloat(0, 1) > 0.3 ? 2 : 1;
