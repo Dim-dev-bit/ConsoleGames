@@ -152,7 +152,7 @@ private:
     static const int _gameH = 20;
     static const int _gameW = 10;
 
-    int _screen[_gameH][_gameW] = {0};
+    int _screen[_gameH][_gameW] = {{0}};
     int _score;
 
     const Vec2 _piecesBlocks[7][4] = {
